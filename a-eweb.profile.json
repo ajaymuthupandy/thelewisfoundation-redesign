@@ -1,0 +1,65 @@
+{
+  "site": "thelewisfoundation",
+  "originalUrl": "https://thelewisfoundation.org/",
+  "originalDomain": "thelewisfoundation.org",
+  "siteType": "single-page",
+  "industry": "ballet-academy",
+  "autoDeploy": false,
+  "homePageLocked": false,
+  "fonts": {
+    "logoFont": "Open Sans",
+    "allowed": [
+      "Open Sans"
+    ],
+    "maxFamilies": 1
+  },
+  "colours": {
+    "brand": [
+      "#F10088",
+      "#272727"
+    ],
+    "maxBrandColours": 2
+  },
+  "header": {
+    "behaviour": "sticky",
+    "navMinPx": 16
+  },
+  "layout": {
+    "maxSideMarginPx": 64,
+    "maxSectionPaddingPx": 96,
+    "maxFooterVh": 0.4,
+    "footerFitsWithLastSection": true,
+    "sectionsFitOneScreen": "single-page",
+    "exemptSelectors": []
+  },
+  "content": {
+    "copy": "short",
+    "allowEyebrows": false,
+    "allowNumberLabels": false
+  },
+  "motion": {
+    "scrollAnimations": "rich",
+    "allowPinnedSections": false,
+    "allowCursorEffects": false,
+    "heroVideoControls": false
+  },
+  "images": {
+    "allowGeneratedImages": false
+  },
+  "design": {
+    "primary": "#102 High-Fashion Art Direction",
+    "supporting": [],
+    "layout": [
+      "#64 Full-Bleed Image Design"
+    ],
+    "interaction": [
+      "#59 Kinetic Typography"
+    ]
+  },
+  "notes": [
+    "Logo wordmark is a light, slightly condensed humanist sans; the site CSS uses Open Sans, so Open Sans (wdth axis, condensed for headings) is the one family.",
+    "Original header banner TODD-website-banner-scaled.jpg returns 404 on the live site; not used.",
+    "Blog, magazine and registration pages exist only on the original domain, so their tiles are not linked (rule 9).",
+    "2026-11-03: user asked for a sticky header (single-page site) and more animation; menu clicks must land exactly below the sticky header."
+  ]
+}

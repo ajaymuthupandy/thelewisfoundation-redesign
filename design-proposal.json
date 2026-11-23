@@ -1,0 +1,13 @@
+{
+  "site": "thelewisfoundation",
+  "industry": "ballet-academy",
+  "style": { "primary": "#102 High-Fashion Art Direction", "supporting": [], "layout": ["#64 Full-Bleed Image Design"], "interaction": ["#59 Kinetic Typography"] },
+  "fonts": ["Open Sans"],
+  "palette": ["#F10088", "#272727"],
+  "hero": "full-bleed stage photograph crossfade like a theatre programme cover, giant condensed title rising letter by letter, progress dashes as slide controls",
+  "sections": ["stage programme hero", "academy discipline switcher with curtain-wipe image", "charcoal vision quote whose words light up on scroll beside pointe shoes", "draggable production reel for the youth ballet company", "outreach three-photo collage on blush", "studio bento: centre of dance, magazine cover, hiring, parent speak", "journal cards that expand on hover", "contact split with register call", "compact charcoal footer"],
+  "motifs": ["stage curtain split reveal on photographs", "pink spotlight line under active items"],
+  "components": ["SplitTitle", "StageHero", "DisciplineSwitcher", "LitQuote", "ProductionReel", "StudioBento", "JournalAccordion", "CurtainImage"],
+  "header": "sticky white bar with sliding active-section underline and scroll progress line, logo left, menu centre-right, pink register pill",
+  "footer": "charcoal single band: logo on white chip, menu, socials, copyright"
+}

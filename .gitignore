@@ -1,0 +1,10 @@
+node_modules
+.next
+qa/
+audit/
+assets-original/
+screenshots/
+.env*
+*.log
+next-env.d.ts
+*.tsbuildinfo
